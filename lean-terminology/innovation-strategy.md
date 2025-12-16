@@ -1,0 +1,3 @@
+# innovation strategy
+
+Lowercase.
